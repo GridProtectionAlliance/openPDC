@@ -266,7 +266,7 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MacrodyneController", "Tool
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConfigurationSetupUtility", "Tools\ConfigurationSetupUtility\ConfigurationSetupUtility.csproj", "{2A74EACF-8291-47C7-A2ED-0D58771F24E2}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "openPDCManager", "Applications\openPDCManager\openPDCManager\openPDCManager.csproj", "{6903507C-C289-4F8F-887C-C2D94C72BA99}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "openPDCManager", "Applications\openPDCManager\openPDCManager.csproj", "{6903507C-C289-4F8F-887C-C2D94C72BA99}"
 EndProject
 Project("{930C7802-8A8C-48F9-8165-68863BCCD9DD}") = "openPDCSetup", "Applications\openPDC\openPDCSetup\openPDCSetup.wixproj", "{6858B393-77B4-4F28-A4B1-14B484C10FB2}"
 	ProjectSection(ProjectDependencies) = postProject
