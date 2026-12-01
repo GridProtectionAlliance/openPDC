@@ -42,7 +42,7 @@
     <DebugSymbols>true</DebugSymbols>
     <DebugType>full</DebugType>
     <Optimize>false</Optimize>
-    <OutputPath>..\..\..\..\Build\Output\Debug\Applications\openPDC\</OutputPath>
+    <OutputPath>..\..\..\Build\Output\Debug\Applications\openPDC\</OutputPath>
     <DefineConstants>DEBUG;TRACE</DefineConstants>
     <ErrorReport>prompt</ErrorReport>
     <WarningLevel>4</WarningLevel>
@@ -52,7 +52,7 @@
     <PlatformTarget>x86</PlatformTarget>
     <DebugType>pdbonly</DebugType>
     <Optimize>true</Optimize>
-    <OutputPath>..\..\..\..\Build\Output\Release\Applications\openPDC\</OutputPath>
+    <OutputPath>..\..\..\Build\Output\Release\Applications\openPDC\</OutputPath>
     <DefineConstants>TRACE</DefineConstants>
     <ErrorReport>prompt</ErrorReport>
     <WarningLevel>4</WarningLevel>
@@ -60,7 +60,7 @@
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|AnyCPU'">
     <DebugSymbols>true</DebugSymbols>
-    <OutputPath>..\..\..\..\Build\Output\Debug\Applications\openPDC\</OutputPath>
+    <OutputPath>..\..\..\Build\Output\Debug\Applications\openPDC\</OutputPath>
     <DefineConstants>DEBUG;TRACE</DefineConstants>
     <DebugType>full</DebugType>
     <PlatformTarget>AnyCPU</PlatformTarget>
@@ -76,7 +76,7 @@
     <Prefer32Bit>false</Prefer32Bit>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|AnyCPU'">
-    <OutputPath>..\..\..\..\Build\Output\Release\Applications\openPDC\</OutputPath>
+    <OutputPath>..\..\..\Build\Output\Release\Applications\openPDC\</OutputPath>
     <DefineConstants>TRACE</DefineConstants>
     <Optimize>true</Optimize>
     <DebugType>pdbonly</DebugType>
@@ -116,49 +116,49 @@
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="DynamicDataDisplay">
-      <HintPath>..\..\..\Dependencies\Microsoft\D3\DynamicDataDisplay.dll</HintPath>
+      <HintPath>..\..\Dependencies\Microsoft\D3\DynamicDataDisplay.dll</HintPath>
     </Reference>
     <Reference Include="GSF.Communication">
-      <HintPath>..\..\..\Dependencies\GSF\GSF.Communication.dll</HintPath>
+      <HintPath>..\..\Dependencies\GSF\GSF.Communication.dll</HintPath>
     </Reference>
     <Reference Include="GSF.Core">
-      <HintPath>..\..\..\Dependencies\GSF\GSF.Core.dll</HintPath>
+      <HintPath>..\..\Dependencies\GSF\GSF.Core.dll</HintPath>
     </Reference>
     <Reference Include="GSF.Historian">
-      <HintPath>..\..\..\Dependencies\GSF\GSF.Historian.dll</HintPath>
+      <HintPath>..\..\Dependencies\GSF\GSF.Historian.dll</HintPath>
     </Reference>
     <Reference Include="GSF.PhasorProtocols">
-      <HintPath>..\..\..\Dependencies\GSF\GSF.PhasorProtocols.dll</HintPath>
+      <HintPath>..\..\Dependencies\GSF\GSF.PhasorProtocols.dll</HintPath>
     </Reference>
     <Reference Include="GSF.PhasorProtocols.UI">
-      <HintPath>..\..\..\Dependencies\GSF\GSF.PhasorProtocols.UI.dll</HintPath>
+      <HintPath>..\..\Dependencies\GSF\GSF.PhasorProtocols.UI.dll</HintPath>
     </Reference>
     <Reference Include="GSF.PhasorProtocols.UI.WPF">
-      <HintPath>..\..\..\Dependencies\GSF\GSF.PhasorProtocols.UI.WPF.dll</HintPath>
+      <HintPath>..\..\Dependencies\GSF\GSF.PhasorProtocols.UI.WPF.dll</HintPath>
     </Reference>
     <Reference Include="GSF.Security">
-      <HintPath>..\..\..\Dependencies\GSF\GSF.Security.dll</HintPath>
+      <HintPath>..\..\Dependencies\GSF\GSF.Security.dll</HintPath>
     </Reference>
     <Reference Include="GSF.ServiceProcess">
-      <HintPath>..\..\..\Dependencies\GSF\GSF.ServiceProcess.dll</HintPath>
+      <HintPath>..\..\Dependencies\GSF\GSF.ServiceProcess.dll</HintPath>
     </Reference>
     <Reference Include="GSF.TimeSeries">
-      <HintPath>..\..\..\Dependencies\GSF\GSF.TimeSeries.dll</HintPath>
+      <HintPath>..\..\Dependencies\GSF\GSF.TimeSeries.dll</HintPath>
     </Reference>
     <Reference Include="GSF.TimeSeries.Transport.UI">
-      <HintPath>..\..\..\Dependencies\GSF\GSF.TimeSeries.Transport.UI.dll</HintPath>
+      <HintPath>..\..\Dependencies\GSF\GSF.TimeSeries.Transport.UI.dll</HintPath>
     </Reference>
     <Reference Include="GSF.TimeSeries.Transport.UI.WPF">
-      <HintPath>..\..\..\Dependencies\GSF\GSF.TimeSeries.Transport.UI.WPF.dll</HintPath>
+      <HintPath>..\..\Dependencies\GSF\GSF.TimeSeries.Transport.UI.WPF.dll</HintPath>
     </Reference>
     <Reference Include="GSF.TimeSeries.UI">
-      <HintPath>..\..\..\Dependencies\GSF\GSF.TimeSeries.UI.dll</HintPath>
+      <HintPath>..\..\Dependencies\GSF\GSF.TimeSeries.UI.dll</HintPath>
     </Reference>
     <Reference Include="GSF.TimeSeries.UI.WPF">
-      <HintPath>..\..\..\Dependencies\GSF\GSF.TimeSeries.UI.WPF.dll</HintPath>
+      <HintPath>..\..\Dependencies\GSF\GSF.TimeSeries.UI.WPF.dll</HintPath>
     </Reference>
     <Reference Include="GSF.Windows">
-      <HintPath>..\..\..\Dependencies\GSF\GSF.Windows.dll</HintPath>
+      <HintPath>..\..\Dependencies\GSF\GSF.Windows.dll</HintPath>
     </Reference>
     <Reference Include="System" />
     <Reference Include="System.Configuration" />
